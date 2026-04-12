@@ -2,7 +2,11 @@
 Analyze machine and operation performance to identify inefficiencies in manufacturing processes.
 
 
+
 Manufacturing Efficiency Analysis
+
+
+<img width="945" height="528" alt="image" src="https://github.com/user-attachments/assets/110439dd-344a-4759-a99a-8f9f52a12adc" />
 
 Objective
 
@@ -52,10 +56,7 @@ Aggregation and comparison across:
 -Operation types
 
 -Validation using job status distribution (Completed / Delayed / Failed)
-Dashboard
 
-
-<img width="945" height="528" alt="image" src="https://github.com/user-attachments/assets/110439dd-344a-4759-a99a-8f9f52a12adc" />
 
 
 The Power BI dashboard provides:
